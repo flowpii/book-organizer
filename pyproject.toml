@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "book-organizer"
+version = "1.0.0"
+description = "根据豆瓣标签将本地目录中的图书自动分类到对应类别目录（多标签时复制到每个类别）"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["requests>=2.25"]
+
+[project.scripts]
+book-organizer = "book_organizer.cli:main"
+
+[tool.setuptools]
+packages = ["book_organizer"]
